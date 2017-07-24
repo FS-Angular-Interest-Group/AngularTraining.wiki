@@ -7,10 +7,10 @@ node_modules appears empty, you may need to run `npm install`
 A:由于工程需要其他lib包支持，需要通过npm进行安装，而刚刚new出来的工程没有下载相关的包，需要安装提示在
 工程目录下执行npm install， 这个会执行比较长时间，需要稍微有些耐心， 如果一直卡住或失败的话，可以考虑换taobao源和安装cnpm尝试。
 
-3.Q:rxjs@^5.0.1 installed at node_modules\.5.4.2@rxjs
+3. Q:[rxjs@^5.0.1 installed at node_modules\.5.4.2@rxjs
 platform unsupported webpack-dev-server@2.4.5 ? chokidar@1.7.0 ? fsevents@^1.0.0 Package require os(darwin) not compatible with your platform(win32)
-[fsevents@^1.0.0] optional install error: Package require os(darwin) not compatible with your platform(win32)
-A: 尝试如下方案。
+[fsevents@^1.0.0] optional install error: Package require os(darwin) not compatible with your platform(win32)]
+A: 尝试如下方案
 方案一：
 cnpm rebuild node-sass
 #不放心可以重新安装下
