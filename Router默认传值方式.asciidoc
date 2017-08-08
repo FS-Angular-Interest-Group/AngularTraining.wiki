@@ -1,1 +1,13 @@
-参照「samplesource\09」的Github Repos页面。
+详细source可参照「samplesource\09」的Github Repos页面。
+默认传值时同样可以使用[routerLink]不过内容不同，
+如app.component.html的「Github Repos」
+URL方式
+##<a [routerLink]="['/github', 'angular']">
+##  Github Repos
+##</a>
+------------------------------------------
+默认方式
+## <a [routerLink]="['/github', {'org': 'angular'}]">
+##  Github Repos
+## </a>
+这里routerLink的第一个参数没有变化依然是要迁移的URL，而第二个参数则为一个Object对象。
