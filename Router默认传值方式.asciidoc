@@ -3,12 +3,20 @@
 如app.component.html的「Github Repos」
 ------------------------------------------
 URL方式
-## <a [routerLink]="['/github', 'angular']">
-##  Github Repos
-## </a>
-------------------------------------------
+<a [routerLink]="['/github', 'angular']">
+  Github Repos
+</a>
+
 默认方式
-## <a [routerLink]="['/github', {'org': 'angular'}]">
-##  Github Repos
-## </a>
+<a [routerLink]="['/github', {'org': 'angular'}]">
+  Github Repos
+</a>
+------------------------------------------
 这里routerLink的第一个参数没有变化依然是要迁移的URL，而第二个参数则为一个Object对象。
+
+如果想要在TypeScript内做迁移则可以参照「repo-list.component.ts」内的source。
+------------------------------------------
+  detal(repo) {
+    this.router.navigate(['github', {org: repo.owner.login, repo: repo.name}]);
+  }
+------------------------------------------
