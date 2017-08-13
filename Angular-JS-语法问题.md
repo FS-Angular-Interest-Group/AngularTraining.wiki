@@ -1,7 +1,7 @@
-## Q：这一段变量的类型该如何解释？
+###  Q1：这一段变量的类型该如何解释？
 `changes: {[propKey: string]: SimpleChange}`
 
-整体代码如下：
+整体代码如下： _(from 05_component)_
 
 	export class VersionChildComponent implements OnChanges {
 	  @Input() major: number;
