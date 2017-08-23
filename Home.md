@@ -1,7 +1,4 @@
 # AngularJS Training WIKI
-## 培训意见
-
-[[培训意见收集]]
 
 ## QA
 
